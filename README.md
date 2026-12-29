@@ -2,7 +2,7 @@
 
 A site for a design agency: seven pages of work, offices and people, and an inbox for the messages it brings. In English and Arabic.
 
-**Live:** https://LIVE
+**Live:** https://designo-gamma-seven.vercel.app
 
 A demo project: the agency and its clients are made up.
 
