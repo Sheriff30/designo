@@ -1,0 +1,184 @@
+{
+  "nav": {
+    "company": "Our company",
+    "locations": "Locations",
+    "contact": "Contact",
+    "main": "Main menu",
+    "footer": "Footer menu",
+    "menu": "Open the menu",
+    "close": "Close the menu",
+    "skip": "Skip to content",
+    "language": "العربية",
+    "logo": "Designo, home",
+    "demo": "A demo project. The agency and its clients are made up.",
+    "inbox": "Team inbox"
+  },
+  "home": {
+    "title": "Award-winning custom designs and digital branding solutions",
+    "text": "With over 10 years in the industry, we are experienced in creating fully responsive websites, app design, and engaging brand experiences. Find out more about our services.",
+    "more": "Learn more",
+    "services": "What we do",
+    "values": "How we work"
+  },
+  "value": {
+    "passionate": {
+      "name": "Passionate",
+      "text": "Each project starts with an in-depth brand research to ensure we only create products that serve a purpose. We merge art, design, and technology into exciting new solutions."
+    },
+    "resourceful": {
+      "name": "Resourceful",
+      "text": "Everything that we do has a strategic purpose. We use an agile approach in all of our projects and value customer collaboration. It guarantees superior results that fulfill our clients’ needs."
+    },
+    "friendly": {
+      "name": "Friendly",
+      "text": "We are a group of enthusiastic folks who know how to put people first. Our success depends on our customers, and we strive to give them the best experience a company can provide."
+    }
+  },
+  "service": {
+    "view": "View projects",
+    "more": "More of our work",
+    "web": {
+      "name": "Web Design",
+      "text": "We build websites that serve as powerful marketing tools and bring memorable brand experiences."
+    },
+    "app": {
+      "name": "App Design",
+      "text": "Our mobile designs bring intuitive digital solutions to your customers right at their fingertips."
+    },
+    "graphic": {
+      "name": "Graphic Design",
+      "text": "We deliver eye-catching branding materials that are tailored to meet your business objectives."
+    }
+  },
+  "project": {
+    "express": {
+      "name": "Express",
+      "text": "A multi-carrier shipping website for ecommerce businesses"
+    },
+    "transfer": {
+      "name": "Transfer",
+      "text": "Site for low-cost money transfers and sending money within seconds"
+    },
+    "photon": {
+      "name": "Photon",
+      "text": "A state-of-the-art music player with high-resolution audio and DSP effects"
+    },
+    "builder": {
+      "name": "Builder",
+      "text": "Connects users with local contractors based on their location"
+    },
+    "blogr": {
+      "name": "Blogr",
+      "text": "Blogr is a platform for creating an online blog or publication"
+    },
+    "camp": {
+      "name": "Camp",
+      "text": "Get expert training in coding, data, design, and digital marketing"
+    },
+    "airfilter": {
+      "name": "Airfilter",
+      "text": "Solving the problem of poor indoor air quality by filtering the air"
+    },
+    "eyecam": {
+      "name": "Eyecam",
+      "text": "Product that lets you edit your favorite photos and videos at any time"
+    },
+    "faceit": {
+      "name": "Faceit",
+      "text": "Get to meet your favorite internet superstar with the faceit app"
+    },
+    "todo": {
+      "name": "Todo",
+      "text": "A todo app that features cloud sync with light and dark mode"
+    },
+    "loopstudios": {
+      "name": "Loopstudios",
+      "text": "A VR experience app made for Loopstudios"
+    },
+    "change": {
+      "name": "Tim Brown",
+      "text": "A book cover designed for Tim Brown’s new release, ‘Change’"
+    },
+    "boxed-water": {
+      "name": "Boxed water",
+      "text": "A simple packaging concept made for Boxed Water"
+    },
+    "science": {
+      "name": "Science!",
+      "text": "A poster made in collaboration with the Federal Art Project"
+    }
+  },
+  "call": {
+    "title": "Let’s talk about your project",
+    "text": "Ready to take it to the next level? Contact us today and find out how our expertise can help your business grow.",
+    "button": "Get in touch"
+  },
+  "about": {
+    "title": "About Us",
+    "text": "Founded in 2010, we are a creative agency that produces lasting results for our clients. We’ve partnered with many startups, corporations, and nonprofits alike to craft designs that make real impact. We’re always looking forward to creating brands, products, and digital experiences that connect with our clients’ audiences.",
+    "talent": {
+      "title": "World-class talent",
+      "one": "We are a crew of strategists, problem-solvers, and technologists. Every design is thoughtfully crafted from concept to launch, ensuring success in its given market. We are constantly updating our skills in a myriad of platforms.",
+      "two": "Our team is multi-disciplinary and we are not merely interested in form — content and meaning are just as important. We give great importance to craftsmanship, service, and prompt delivery. Clients have always been impressed with our high-quality outcomes that encapsulates their brand’s story and mission."
+    },
+    "deal": {
+      "title": "The real deal",
+      "one": "As strategic partners in our clients’ businesses, we are ready to take on any challenge as our own. Solving real problems require empathy and collaboration, and we strive to bring a fresh perspective to every opportunity. We make design and technology more accessible and give you tools to measure success.",
+      "two": "We are visual storytellers in appealing and captivating ways. By combining business and marketing strategies, we inspire audiences to take action and drive real results."
+    }
+  },
+  "office": {
+    "list": "Our offices",
+    "see": "See location",
+    "contact": "Contact",
+    "central": "Contact Us (Central Office)",
+    "map": "Open {{name}} on a map",
+    "canada": {
+      "name": "Canada",
+      "office": "Designo Central Office",
+      "address": "3886 Wellington Street\nToronto, Ontario M9C 3J5"
+    },
+    "australia": {
+      "name": "Australia",
+      "office": "Designo AU Office",
+      "address": "19 Balonne Street\nNew South Wales 2443"
+    },
+    "united-kingdom": {
+      "name": "United Kingdom",
+      "office": "Designo UK Office",
+      "address": "13 Colorado Way\nRhyd-y-fro SA8 9GA"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "text": "Ready to take it to the next level? Let’s talk about your project or idea and find out how we can help your business grow. If you are looking for unique digital experiences that’s relatable to your users, drop us a line.",
+    "name": "Name",
+    "email": "Email Address",
+    "phone": "Phone",
+    "body": "Your Message",
+    "submit": "Submit",
+    "empty": "Can’t be empty",
+    "badEmail": "Please use a valid email address",
+    "badPhone": "Please use a valid phone number",
+    "tooLong": "Too long",
+    "sent": "Thank you, {{name}}",
+    "sentText": "Your message is with us. This is a demo project, so nobody will write back to {{email}}, but you would be next in line.",
+    "another": "Write another message",
+    "failed": "We couldn’t send your message. Check your connection and try again.",
+    "busy": "We’re getting a lot of messages right now. Try again in an hour."
+  },
+  "inbox": {
+    "title": "Inbox",
+    "demo": "This is a copy to try: the messages are made up, and your changes go when you close the page.",
+    "new_zero": "Nothing new",
+    "new_one": "{{count}} new message",
+    "new_other": "{{count}} new messages",
+    "none": "No messages yet.",
+    "reply": "Reply",
+    "read": "Mark as read",
+    "unread": "Mark as new",
+    "failed": "That didn’t work. Check your connection and try again.",
+    "signIn": "Team sign in",
+    "signOut": "Sign out"
+  }
+}
