@@ -103,6 +103,9 @@ export const SiteFooter: FC<{ hasCall: boolean }> = ({ hasCall }) => {
               {t('nav.inbox')}
             </KitLink>
           </p>
+          <p lang="en" dir="ltr" className="mt-4 text-center text-sm text-white/60">
+            Made with love by Sherif Fouad
+          </p>
         </div>
       </div>
     </footer>
